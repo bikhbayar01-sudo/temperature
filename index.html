@@ -7,47 +7,34 @@
     <link rel="stylesheet" href="index.css">
 </head>
 <body id="bie" class="container">
-    <div>
-        <div class="backg">
-        <div class="tom bie">
-        <p>Enter temperature</p>
-        <div>
-            <h2>Degree</h2>
-            <input id="input2" type="number">
-            <select name="" id="select">
-                    <option value="cels">°C </option>
-                    <option value="fahren">°F</option>
-                    
-                </select>
-        </div>        
+    <div  class="backg">
+        <div class="section1">
+            <p>Enter Temperature</p>
+            <p>degree</p>
             <div>
-                <h2>Convert in</h2>
+                <input type="number" id="number"/>
 
-
-                <select name="" id="select2">
-                    <option value="celsius">celsius °C</option>
-                    <option value="fahrenheit">fahrenheit°F</option>
-                    
+                <select class="ded" id="Temperature">
+                    <option value="faranh">°F</option>
+                     <option value="cels">°C</option>
                 </select>
-            </div>    
-            <button class="button" id="button">Convert</button>
-            <p id="result"></p>
+
+            </div>
+            <p>Convert in</p>
+        <div class="small">
+            <select class="dod" id="selection">
+                    <option value="celsius">°C</option>
+                    <option value="fahrenheit">°F</option>
+                </select>
+            <button class="btn">Convert</button> 
+        </div>    
+                
         </div>
-        <div></div>
-
+        <div class="section2">
+            <p class="result"></p>
+        </div>
     </div>
-
-    </div>
-        
-</div>
 
 <script src="index.js"></script>
 </body>
 </html>
-
-<!-- 
-1. geriin computer deeree anh file-aa tatahdaa => git clone https://github.com/bikhbayar01-sudo/temperature.git
-2. hiisen zuilee pushlehdee => git add . 
-git commit -m "yu hiisne bichne"
-git push
-3. gertee hiisen uurchlultuu hicheeliih dre tatahdaa git pull -->

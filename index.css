@@ -1,2 +1,56 @@
-.backg{background-color: darkblue; width: 500px; height: 500px;}
-.container{background-color: white; width: 200vh; height: 200vh;}
+* {
+  margin: 0;
+  padding: 0;
+  gap: 30px;
+}
+.backg {
+  background-color: beige;
+  width: 800px;
+  height: 400px;
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+    border: 2px red solid;
+
+}
+.section1 {
+  height: 500px;
+  width: 300px;
+  gap: 50px;
+  display: flex;
+flex-direction: column;
+gap: 50px;
+  border-right: 2px red solid;
+
+}
+.section2 {
+  height: 250px;
+  width: 250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.small {
+  display: flex;
+  flex-direction: column;
+}
+.btn {
+  background-color: green;
+  display: flex;
+  height: 30px;
+  width: 100px;
+}
+.dod {
+  height: 30px;
+  width: 100px;
+}
+.small {
+  gap: 20px;
+}
+.ded {
+  gap: 20px;
+}
