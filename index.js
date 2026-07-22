@@ -9,12 +9,12 @@ btn.addEventListener("click", function () {
   console.log(Temperature.value, selection.value);
 
   if (Temperature.value === "cels" && selection.value === "fahrenheit") {
-    result.textContent = (numbers * 9) / 5 + 32;
+    result.textContent = (numbers * 9) / 5 + 32 + "°F";
   } else if (Temperature.value === "cels" && selection.value === "celsius") {
-    result.textContent = numbers;
+    result.textContent = numbers + "°C";
   } else if (Temperature.value === "faranh" && selection.value == "celsius") {
-    result.textContent = (numbers - 32 * 5) / 9;
+    result.textContent = (numbers - 32 * 5) / 9 + "°C";
   } else {
-    result.textContent = numbers;
+    result.textContent = numbers + "°F";
   }
 })
